@@ -29,20 +29,37 @@ void cube_value() {
     (void)cube;
 }
 
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int swift_haven();
-extern "C" void serene_grove();
-extern "C" void lucid_thicket();
-extern "C" void eager_orbit();
-extern "C" void golden_compass();
+extern "C" void swift_delta();
+extern "C" void hidden_harbor();
+extern "C" void frost_meadow();
+extern "C" void prime_grove();
 
 int main() {
     sum_evens();
     collect_triples();
     average_values();
     cube_value();
-    serene_grove();
-    lucid_thicket();
-    eager_orbit();
-    golden_compass();
+    square_value();
+    count_spaces();
+    swift_delta();
+    hidden_harbor();
+    frost_meadow();
+    prime_grove();
     return swift_haven();
 }
